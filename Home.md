@@ -5,3 +5,6 @@ Neeeded to install:
     pip install mysql-python
     pip install uwsgi
     apt-get install nginx
+
+
+[Serving Flask with nginx](http://vladikk.com/2013/09/12/serving-flask-with-nginx-on-ubuntu/)
