@@ -8,8 +8,20 @@ Neeeded to install:
 
 
 
-##MySQL in docker
-    docker run --name rutaaccesible_mysql -e MYSQL_ROOT_PASSWORD=123456 -d mysql:5.7
+##Steps
+create network
+
+    docker network create app
+
+build flaskapp container
+    docker build -t dnaranjo/flaskapp .
+
+runmysql container
+
+    docker run --name rutaaccesible_mysql --net=app -e MYSQL_ROOT_PASSWORD=123456 -d mysql:5.7
+
+run flask container
+    docker run --name rutaaccesible_flask --net=app -d dnaranjo/
 [Serving Flask with nginx](http://vladikk.com/2013/09/12/serving-flask-with-nginx-on-ubuntu/)
 
 
