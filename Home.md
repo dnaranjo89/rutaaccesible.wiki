@@ -25,6 +25,14 @@ run flask container
 
     docker run --name rutaaccesible_flaskapp -p 80:80-v /data:/data --net=app -d dnaranjo/flaskapp
 
+install requirements
+
+```
+source /data/rutaaccesible_venv/bin/activate
+pip install -r /data/rutaaccesible/requirements.txt
+```
+
+
 [Serving Flask with nginx](http://vladikk.com/2013/09/12/serving-flask-with-nginx-on-ubuntu/)
 
 
