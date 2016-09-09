@@ -23,7 +23,7 @@ runmysql container
 
 run flask container
 
-    docker run --name rutaaccesible_flaskapp -p 80:80-v /data:/data --net=app -d dnaranjo/flaskapp
+    docker run --name rutaaccesible_flaskapp -p 80:80 -v /data:/data --net=app -d dnaranjo/flaskapp
 
 install requirements
 
