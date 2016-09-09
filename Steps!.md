@@ -13,5 +13,5 @@ docker network create app
 
 # Run containers
 docker run --name rutaaccesible_mysql --net=app -e MYSQL_ROOT_PASSWORD=123456 MYSQL_DATABASE=rutaaccesible -d mysql:5.7
-docker run --name rutaaccesible_flaskapp -p 80:80-v /data:/data --net=app -d dnaranjo/flaskapp
+docker run --name rutaaccesible_flaskapp -p 80:80 -v /data:/data --net=app -d dnaranjo/flaskapp
 ```
